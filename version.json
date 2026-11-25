@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.1/Bestial.exe",
-  "notes": "corrected how the tool checkbs tiger/fox form state. now its always accurate",
+  "version": "1.7.2",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.2/Bestial.exe",
+  "notes": "MFJ distance step fixed. Manual window name save per char ID and minor bug fixes.",
   "required": false,
-  "sha256": "f68e69e791d556aa3d9605f7e31c9503d475f87b06dcc1b53fba2184e16ec566"
+  "sha256": "90ca2b63cf50e7857c2b1a1113c33209287d4bd1a97d9ec0f3e08d02aecb493a"
 }
