@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.2/Bestial.exe",
-  "notes": "MFJ distance step fixed. Manual window name save per char ID and minor bug fixes.",
+  "version": "1.7.3",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.3/Bestial.exe",
+  "notes": "Added feature to open any boxes auto (useful when u stack a lot of boxes and lazy to open them) and enhanced 10m big note exchange",
   "required": false,
-  "sha256": "90ca2b63cf50e7857c2b1a1113c33209287d4bd1a97d9ec0f3e08d02aecb493a"
+  "sha256": "5115c0147cb79c94e9f216a9fa47e0111b58565b3a4a0fb572c191e106eaef1a"
 }
