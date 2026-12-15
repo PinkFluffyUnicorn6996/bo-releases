@@ -1,7 +1,7 @@
 {
-  "version": "1.7.4",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.4/Bestial.exe",
-  "notes": "Price checker now also checks auction hall for prices",
+  "version": "1.7.5",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.5/Bestial.exe",
+  "notes": "MineRoutes now supports T5. Macros now support in game \"Macros\", MFJ Autopath reworked.",
   "required": false,
-  "sha256": "e46f47bbbf5dd14ee483a50b5374df714c28ac460955a5d0f828da886516d1b0"
+  "sha256": "ce41080fa959799c7bdfe14d41be20d5b549101b5ba228926b8a896d19345855"
 }
