@@ -1,7 +1,7 @@
 {
-  "version": "1.7.5",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.7.5/Bestial.exe",
-  "notes": "MineRoutes now supports T5. Macros now support in game \"Macros\", MFJ Autopath reworked.",
+  "version": "1.8.0",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.8.0/Bestial.exe",
+  "notes": "Everything now works minimized to system tray - mineroutes, WQ,, AutoMob. Added button to show target HP and button to save target player's appearance.",
   "required": false,
-  "sha256": "ce41080fa959799c7bdfe14d41be20d5b549101b5ba228926b8a896d19345855"
+  "sha256": "0bc2289d98044c3fbd9a88a33c352ed4c23f2e4eedc3922470d296dbb7c4cd39"
 }
