@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.8.0/Bestial.exe",
-  "notes": "Everything now works minimized to system tray - mineroutes, WQ,, AutoMob. Added button to show target HP and button to save target player's appearance.",
+  "version": "1.8.1",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.8.1/Bestial.exe",
+  "notes": "Easy AI setup (Settings>settings tab). Register Tokenrouter account and press button to get API > done",
   "required": false,
-  "sha256": "0bc2289d98044c3fbd9a88a33c352ed4c23f2e4eedc3922470d296dbb7c4cd39"
+  "sha256": "057d84f3e6f1994d0f54f9e37144c978ec90a9af959ed72642c1fc2705c6f0be"
 }
