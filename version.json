@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.8.1/Bestial.exe",
-  "notes": "Easy AI setup (Settings>settings tab). Register Tokenrouter account and press button to get API > done",
+  "version": "1.9.0",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.0/Bestial.exe",
+  "notes": "Big AutoMob rework and little tweaks here and there (autoreply is extremely smart now in AutoMob, WQ and MineRoutes)",
   "required": false,
-  "sha256": "057d84f3e6f1994d0f54f9e37144c978ec90a9af959ed72642c1fc2705c6f0be"
+  "sha256": "f83da2b90eba431ef2bb80bfad7cd417a62a3de8c4633664f13176304afa4789"
 }
