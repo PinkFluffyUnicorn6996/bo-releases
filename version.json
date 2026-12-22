@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.1/Bestial.exe",
-  "notes": "Added RU app language. Added ChatGPT support + proxy support. Tweaks and fixes here and there",
+  "version": "1.9.2",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.2/Bestial.exe",
+  "notes": "Big Connect AI rework and little tweaks. Everything seems stable",
   "required": false,
-  "sha256": "34e091b6f915638681e35c4d0be888f246223baeabb6b6f09915cfd5ec0e0160"
+  "sha256": "65cd01c82bf97186f383853c21f74305c3c507d3589f1cca85b1052b21571a51"
 }
