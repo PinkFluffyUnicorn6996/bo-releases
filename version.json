@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.0/Bestial.exe",
-  "notes": "Big AutoMob rework and little tweaks here and there (autoreply is extremely smart now in AutoMob, WQ and MineRoutes)",
+  "version": "1.9.1",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.1/Bestial.exe",
+  "notes": "Added RU app language. Added ChatGPT support + proxy support. Tweaks and fixes here and there",
   "required": false,
-  "sha256": "f83da2b90eba431ef2bb80bfad7cd417a62a3de8c4633664f13176304afa4789"
+  "sha256": "34e091b6f915638681e35c4d0be888f246223baeabb6b6f09915cfd5ec0e0160"
 }
