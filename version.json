@@ -1,7 +1,7 @@
 {
-  "version": "1.9.3",
-  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.3/Bestial.exe",
-  "notes": "AutoMobs map, Buffs issue during automob fixed",
+  "version": "1.9.4",
+  "url": "https://github.com/PinkFluffyUnicorn6996/bo-releases/releases/download/v1.9.4/Bestial.exe",
+  "notes": "AutoMob autoattack fixed, automob chars can use tiger/fox form skills/buffs. Buffs tracking enhanced",
   "required": false,
-  "sha256": "b02219da457c627d4f5cfc221bb2bec24eca55a229288d0ec09468abec1b0e1a"
+  "sha256": "60f13dca4ba62005640554f32d8dd15672261880c02f9b344357b826015b3dc5"
 }
